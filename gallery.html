@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Gemstone Gallery</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <a class="brand" href="index.html">
+                <img src="images/logo.jpeg" alt="The Gemstone Gallery logo" width="44" height="44">
+                <span>The Gemstone Gallery</span>
+            </a>
+            <button type="button" class="menubutton" id="menubutton">Menu</button>
+            <div class="navlinks" id="navlinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagehero galleryhero">
+            <div class="container">
+                <p class="eyebrow">A LITTLE SOMETHING THAT SHINES</p>
+                <h1>Our Gallery</h1>
+                <p class="textblock">Explore the details, find a piece that feels like you, and message us when one catches your eye.</p>
+            </div>
+        </section>
+
+        <section class="galleryproducts">
+            <div class="container">
+                <div class="galleryintro">
+                    <div><p class="eyebrow sectioneyebrow">FIND YOUR FAVOURITE</p><h2>Explore the collection</h2></div>
+                    <p>Choose a category to make browsing easier. Each piece has its own little details to discover.</p>
+                </div>
+                <!-- Filter buttons (script.js shows and hides the cards) -->
+                <div class="filterbar" id="filterbar">
+                    <button type="button" class="filterbutton active" data-filter="all" aria-pressed="true">All pieces</button>
+                    <button type="button" class="filterbutton" data-filter="rings" aria-pressed="false">Rings</button>
+                    <button type="button" class="filterbutton" data-filter="necklaces" aria-pressed="false">Necklaces</button>
+                    <button type="button" class="filterbutton" data-filter="earrings" aria-pressed="false">Earrings</button>
+                    <button type="button" class="filterbutton" data-filter="bracelets" aria-pressed="false">Bracelets</button>
+                    
+                </div>
+
+                <div class="cardgrid productgrid" id="productgrid"></div>
+                <div class="galleryfootnote">
+                    <span class="galleryfootnote-star" aria-hidden="true">✦</span>
+                    <h2>There’s more to explore</h2>
+                    <p>Discover more jewellery on our Instagram page, and message us about the pieces you love.</p>
+                    <a class="button small" href="https://www.instagram.com/thegemstonegallery621/">Explore more on Instagram</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="ctabanner">
+            <div class="container">
+                <h2>Can't see what you want?</h2>
+                <p class="textblock">Message us on Instagram and tell us what you are looking for.</p>
+                <a class="button" href="https://www.instagram.com/thegemstonegallery621/">Message us on Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footerbrand">The Gemstone Gallery</p>
+        <p>Timeless Beauty. Precious You.</p>
+        <div class="footerlinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://www.instagram.com/thegemstonegallery621/">Instagram</a>
+        </div>
+        <p>&copy; 2026 The Gemstone Gallery. Online jewellery from Raipur, Chhattisgarh.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
